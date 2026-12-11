@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /confidentialite/
+
+Sitemap: https://chezlena-formation.com/sitemap.xml
